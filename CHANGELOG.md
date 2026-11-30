@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.7.0](https://github.com/wynxing/colab-playground/compare/v0.6.2...v0.7.0) (2026-11-30)
+
+
+### Added
+
+* **core,app:** add session controls, an SSH 429 reset, and an IDE Remote-SSH helper ([#27](https://github.com/wynxing/colab-playground/issues/27)) ([b707b69](https://github.com/wynxing/colab-playground/commit/b707b6932129ea64d40df543d98cba0bcfcae6aa))
+* **core,app:** keep a runtime's outputs, and upload or list files on the VM ([#26](https://github.com/wynxing/colab-playground/issues/26)) ([b86cfbe](https://github.com/wynxing/colab-playground/commit/b86cfbedfd21d0660975bf8d45c59f3d8c504d49))
+* **core,app:** reattach a live plugin run after a restart, and watch more events ([#28](https://github.com/wynxing/colab-playground/issues/28)) ([6cee161](https://github.com/wynxing/colab-playground/commit/6cee1619d81cdd321451c539a45ced4d2e5fe8ef))
+* **core,app:** show live RAM, GPU memory and disk on sessions and runs ([#29](https://github.com/wynxing/colab-playground/issues/29)) ([9b3a489](https://github.com/wynxing/colab-playground/commit/9b3a489bcf248fa0dd28fab642981f4f0f8d2bae))
+* **core,app:** accept plugin manifest v2, with job mode, file inputs, named secrets and live metrics ([#30](https://github.com/wynxing/colab-playground/issues/30)) ([ab8dc1b](https://github.com/wynxing/colab-playground/commit/ab8dc1b9d00d63256337757cebe6c7920bdc284a))
+* **core,app:** add a native direct Colab backend beside the CLI ([#31](https://github.com/wynxing/colab-playground/issues/31)) ([9d06811](https://github.com/wynxing/colab-playground/commit/9d06811530497a51bb06e573bedbd1e2b8c4baa5))
+* **core,app:** bundle vLLM, Whisper, training and Civitai plugins ([#32](https://github.com/wynxing/colab-playground/issues/32)) ([373fdcb](https://github.com/wynxing/colab-playground/commit/373fdcbd02e7f227a7e31816d3fde3d6c918b8e2))
+* **core,app:** let an agent select an account and run a job ([#33](https://github.com/wynxing/colab-playground/issues/33)) ([9e96bb6](https://github.com/wynxing/colab-playground/commit/9e96bb6f7b3511f9e7ebf377cc974f592f9ddcbf))
+
+
+### Fixed
+
+* **core:** handle post-0.8.0 google-colab-cli exit codes and SSH 429 session limits ([#25](https://github.com/wynxing/colab-playground/issues/25)) ([3c425ec](https://github.com/wynxing/colab-playground/commit/3c425ec85681e4462dbfc9bf6a08f5ba190a5e9c))
+
+
 ## [0.6.2](https://github.com/wynxing/colab-playground/compare/v0.6.1...v0.6.2) (2026-11-26)
 
 
